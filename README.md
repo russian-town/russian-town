@@ -1,16 +1,26 @@
-## Hi there 👋
+# Yuriy Golobokov
 
-<!--
-**russian-town/russian-town** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Unity Developer | C# | Gameplay Systems | Editor Tools
 
-Here are some ideas to get you started:
+I'm a Unity developer focused on gameplay systems, game architecture, editor tools, AI, debugging and performance optimization.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently working on **Confused Culture**, an isometric narrative RPG.
+
+## Skills
+
+Unity · C# · Gameplay Programming · Software Architecture · Editor Scripting · AI · NavMesh · ECS · Entitas · Debugging · Profiling · Performance Optimization · Git
+
+## Projects
+
+### Confused Culture
+An isometric narrative RPG currently in development.
+
+### Utility AI
+A Unity project focused on Utility AI architecture and decision-making systems.
+
+### ECS Survivors
+A Unity project exploring ECS-based gameplay architecture.
+
+## Contacts
+
+[LinkedIn](https://www.linkedin.com/in/globokovyuriy1613/) · [Telegram](https://t.me/nwot_naissur)
