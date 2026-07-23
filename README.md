@@ -16,17 +16,33 @@ Unity · C# · Gameplay Programming · Software Architecture · Object-Oriented 
 
 An isometric narrative RPG currently in development.
 
+### [Match-3](https://github.com/russian-town/Match-3)
+
+A Unity and C# project originally developed as a technical assignment for a job application.
+
+## Learning Projects
+
 ### [Utility AI](https://github.com/russian-town/Utility_AI)
 
-A Unity project focused on Utility AI architecture and decision-making systems.
+A Unity project created while studying Utility AI architecture and decision-making systems.
 
 ### [ECS Survivors](https://github.com/russian-town/ecs-survivors)
 
-A Unity project exploring ECS-based gameplay architecture.
+A Unity project created while studying ECS-based gameplay architecture.
 
-### [Match-3](https://github.com/russian-town/Match-3)
+### [KnowledgeIsPower](https://github.com/russian-town/KnowledgeIsPower)
 
-A Match-3 game project developed with Unity and C#.
+A project created as part of my learning and development practice.
+
+## Teaching Projects
+
+### [test](https://github.com/russian-town/test)
+
+An educational project used to teach my students manual software testing.
+
+### [testbank777](https://github.com/russian-town/testbank777)
+
+An educational project created for practical exercises in manual software testing.
 
 ## Contacts
 
